@@ -58,7 +58,7 @@ jobs:
         run: bun run test:integration
 
       - name: Install Semantic Release and Plugins
-        run: bun add -d semantic-release @semantic-release/changelog @semantic-release/exec
+        run: bun add -d semantic-release@^25 @semantic-release/changelog@^7 @semantic-release/exec@^7
 
       - name: Permissions for semantic-release
         run: chmod +x ./node_modules/.bin/semantic-release
