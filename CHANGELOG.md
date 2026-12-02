@@ -1,3 +1,10 @@
+## [2.11.2](https://github.com/kexa-io/Kexa/compare/v2.11.1...v2.11.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **ci:** pin semantic-release to v25 (v26 requires Node >= 26.13) ([9dfba16](https://github.com/kexa-io/Kexa/commit/9dfba1697a65e38b975024f713229d6a92ac1c46)), closes [#760](https://github.com/kexa-io/Kexa/issues/760)
+
 ## [2.11.1](https://github.com/kexa-io/Kexa/compare/v2.11.0...v2.11.1) (2026-09-11)
 
 
