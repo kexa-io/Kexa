@@ -1,4 +1,7 @@
-## [2.11.2](https://github.com/kexa-io/Kexa/compare/v2.11.1...v2.11.2) (2026-12-02)
+# Changelog
+
+## [v2.11.2] - 2026-12-02
+
 
 
 ### Bug Fixes
