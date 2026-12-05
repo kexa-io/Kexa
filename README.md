@@ -2,6 +2,17 @@
 sidebar_position: 1
 ---
 
+> [!IMPORTANT]
+> **Kexa v2 is no longer maintained. Use [kxn](https://github.com/kexa-io/kxn), its successor.**
+>
+> kxn is the new Kexa engine: one Rust binary, no agent, 1,800+ rules (CIS, OWASP, CVEs) for servers, databases, Kubernetes, cloud, SaaS and websites. Install it with:
+>
+> ```bash
+> curl -fsSL https://raw.githubusercontent.com/kexa-io/kxn/main/install.sh | sh
+> ```
+>
+> This repository is archived and read-only. Releases and the `kexa/kexa` Docker images stay available.
+
 # Kexa 
 
 [![Contributors][contributors-shield]][contributors-url]
